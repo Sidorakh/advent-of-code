@@ -15,6 +15,7 @@ const day_dir = path.join(`./`,year.toString(),`${day}`.padStart(2,'0'));
 
 if (!fs.existsSync(day_dir)) {
     console.log(`${day_dir} does not exist`);
+    return;
 }
 
 console.log(day_dir);
